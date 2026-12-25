@@ -1,0 +1,55 @@
+---
+layout: post
+title: Ugh, Fine.
+date: 2026-12-25 22:50:50 +0100
+categories: hardware apple
+tags: opinion tech rant
+media_subpath: /assets/06-ugh-fine
+image:
+  path: apple-logo.png
+  alt: Apple Logo
+---
+
+I've disliked Apple for most of my life for numerous reasons including anti consumer actions, and bad product and software design. They're a company that loves making decisions for you, which annoys me. Despite that, I own a Mac, and I use it a lot.
+
+Recently, I found a very good deal online on a barely-used MacBook Pro. Given that I was looking for a new laptop anyway, I had a look. I tried finding something that met my needs similarly, and everything I found was either far more expensive, or made compromises in other areas. This thing became more and more appealing. Of course it would also come with major drawbacks. Most of all macOS and Apple's locked down ecosystem. This was also a feature in a way because some creative software simply doesn't work that well on Linux (yet), and having at least one device with a corpo OS on it can come in handy.
+
+After wrestling with the decision for a few weeks, I pulled the trigger and ordered the thing. After using it for a few months, I have some thoughts.
+
+## The good
+
+### Hardware
+
+This is clearly Apple's strength. This thing rips, especially compared to my old ThinkPad. The keyboard is nice, the trackpad is the best I've ever used. The chassis is sturdy and the hinge is very smooth and satisfying. I am also quite pleased with the I/O. Apple had this brief demonic period where they simultaneously wanted their laptops to have nothing but USB-C while also refusing to put USB-C on their phones. This is seems to be as good as over, and almost all of the ports I'd want are on here, except for USB-A and RJ-45. I don't use either that much anymore, so I guess I'll survive it. The battery life is also great, as one would expect from a well-optimized ARM system. The display and speakers are also quite nice. The screen being glossy improves contrast and sharpness, but it also makes it, well, glossy, which means I get the classic phone experience of seeing myself when the screen dims. I had to get used to it, but I've been loving it for tasks that need accuracy like video or photo editing. 120Hz is also nice, of course.
+
+## Software
+
+macOS is pretty cohesive and well-optimized. It's fast, it's snappy, and it's great for a laptop formfactor that revolves around trackpad navigation. I don't _hate_ liquid glass, though I do wish I could opt for a fully opaque design. The fact that I can use my familiar terminal commands is great, and I appreciate that I don't need an Apple account to use the device and can install software from the terminal using Homebrew. It really sucks that this is something that needs to be appreciated, and Apple can always wake up and choose evil, forcing me to make an account. Currently, it's alright, though. The trackpad is very well supported by the OS and gestures work great. Spotlight is nice, though it is a little slow. When I search something, it returns a result after the first few key presses, but then takes a few seconds to update the result based on what I typed since. This has caused me to open the wrong thing many, many times.
+
+Linux works! Dual booting Asahi has been great. It works well, most of the features work (the fingerprint reader unfortunately doesn't), and it's great to be able to boot Linux when macOS annoys me, which does happen a few times a week.
+
+## The bad
+
+In terms of hardware, my main complaint is that the chassis has a lot of sharp edges. The OS is a different story, because there is plenty to complain about there.
+
+Straight out of the box, macOS honestly sucks. Window management is confusing, workspace management is confusing, basic functionality, such as three-finger middle click, simply don't exist, and it is abhorrent for anything other than laptop use. As soon as you dock this thing and try to use it with a keyboard and mouse on an external monitor, it sucks. I'm sure you can buy a bunch of Apple's other products and it's suddenly great, but that is not an excuse and also not a quality solution.
+
+Some stuff is fixable, usually by installing some third-party software and giving it access to your entire machine. Many of them are paid, unfortunately. Speaking of third party software: Software that has not been signed with an Apple developer key gets treated as if it's WannaCry or Stuxnet or something. You can run it, but the allow prompt is in System Settings for some reason. Generally macOS manages to combine some of the best and worst design at the same time, with very little in between.
+
+I can't really talk about much about Apple's system apps because I haven't really used any of them. I never opened Safari, Apple Music, or the App Store, since I installed all of my preferred software with Homebrew and have been using that since.
+
+There's plenty I can say about keyboard shortcuts. They suck. Instead of the usual Ctrl, Alt, and Super mod keys, you get Control, Option, and Command. So far, so good. The problem is that they don't make any sense. On Linux (and Windows), Super is the system key. It handles all OS shortcuts. The Mac equivalent, Command, is a horrible mess that tries, and fails, to combine Ctrl with Super. Some shortcuts are app, some are system, it's something that you'll have to figure out using muscle memory because there is no sensible rule behind it. What this also means, is that the amount of system keyboard shortcuts is very limited, and Control is a key that barely gets used, making it pretty much a waste of space. AltGr, which I love since it gives me a whole additional keyboard layer for special characters, also doesn't exist. Instead, you get two Command and two Option keys... for some reason. The fn button is in the bottom left, where you would expect Control to be. Many manufacturers have started doing this, and it's stupid. Fn also has a globe symbol on it, and pressing it opens an emoji picker... for some reason. It's a shame that such a good keyboard has to be held back with such a terrible layout. Fortunately, on Linux, it works as usual, and is actually usable.
+
+Now I feel obligated to say the line: There's one more thing:
+
+### Finder (a reasonable critique)
+
+This piece of shit deserves its own section.
+
+I fucking hate Finder. It is absolute garbage and should be killed with fire. It has to be the worst system application I have ever used. The amount of frustration this one program has caused probably shortened my lifespan by a year already. To start, it doesn't even do its name any justice. When I search for something, it never does what I want it to do. It doesn't find shit. When I'm in a folder, it doesn't search that folder. I have to manually tell it to. Except in network shares, there it just... won't. It also bloats every folder you ever open in it with hidden files that serve no reasonable purpose. Part of what it saves is your view options, so how the contents are displayed. Why on Earth that has to be stored as a hidden file in that folder, has not yet occured to me. What it also means is that when you change your view options, the button to make these new options the default only affects folders you have never opened before. How great. The defaults also suck, of course. They don't sort folder contents at all. Even worse: They don't even make items adhere to a grid. You can place items anywhere, make a literal pile of files and folders, I genuinely resent it. As if all of this weren't enough, mounting and using network shares is also misery, of course. Don't worry, though, there's third-party software that claims to fix all of this. That being said, most of it is either terrible, or paid, or both.
+
+## Conclusion
+
+I don't like Apple, I don't love macOS, and I hate Finder. The claims that it's easy to use, user-friendly, or "just works" are absolutely not true, and Mac also requires tinkering and headache to use. At least it's not Windows, I guess. The hardware is good, though, and for a good price, it may very well be worth considering. My Resolve and FL Studio experience has been better than ever.
+
+*Image credit: [Wikimedia](https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg)*
