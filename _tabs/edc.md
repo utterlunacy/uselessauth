@@ -11,7 +11,8 @@ order: 4
 
 - Victorinox SAK
 - Gerber Shard
-- Vanguard Tripod Multitool
+- Hex Key
+- SmallRig Tripod Multitool
 
 ### Tech
 
@@ -22,8 +23,8 @@ order: 4
 
 ### Misc.
 
-- Earplugs
-- Pularys Funky Wallet (From Poland)
+- Loop Switch Earplugs
+- Pularys Funky Wallet
 - Keys
 - Notebook
 - Pen
@@ -32,12 +33,11 @@ order: 4
 
 ### Tools
 
-- Digital Caliper
 - Flashlight
 - Folding Knife
 - Lighter
 - Stubby Screwdriver
-- Small Allen Wrench
+- Small Hex Key
 
 ### Tech
 
@@ -56,9 +56,8 @@ order: 4
   - C → C 0.12m
   - C → C 2m
   - C → C Right-Angle 0.5m
-- Canon 80D (usually with Sigma 24-70mm f/2.8)
-- Lenovo T470s (24GB) **or** Lenovo T14 Gen 4 (both running CachyOS with Hyprland)
-- Samsung Galaxy Tab S4 + S-Pen
+- Sony a6700 (usually with Tamron 17-70mm f/2.8)
+- 14" MacBook Pro (M1 Pro, 32GB) running Asahi Linux
 - Ventoy
 
 ### Misc.
@@ -72,5 +71,5 @@ order: 4
 - Menstrual Pads
 - Micro Fiber Cloth
 - Pens
-- Small Pouch (with penguin stickers)
+- Sticker Pouch (with penguin stickers)
 - Water ([Hydro Homies](https://lemmy.world/c/hydrohomies))
