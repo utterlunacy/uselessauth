@@ -58,4 +58,8 @@ To be clear: I am not here to demonize Proton. I'm sure that there are plenty of
 
 This is it for me, though. I'll be moving away from Proton and taking my business elsewhere. I wish them all the best and hope they can find a way out of this.
 
+## Update 2026-12-26
+
+By now my subscription has expired, and I no longer use Proton. After my subscription ended, they gave me a free month of their Unlimited plan. Okay, sure. What I didn't read when glancing at that email, though, was that my paid plan would resume after this trial ended. So imagine my surprise when I open up my email one day and find an email from Proton telling me that I need to pay. Of course one can argue that I should have read the email in full and that this is my fault, but I think it's still a bit scummy.
+
 *Image credit: [Wikimedia](https://commons.wikimedia.org/wiki/File:Proton_AG_logo.svg)*
