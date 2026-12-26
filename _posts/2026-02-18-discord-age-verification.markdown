@@ -10,7 +10,7 @@ image:
   alt: discord logo face scan by luna
 ---
 
-In 2023, [I wrote a piece about Discord](https://uselessauth.github.io/posts/discord-not-main-messenger/). I argued that Discord was not built to be a private messenger and not suitable for sharing private information. Back then, I still thought of Discord as tolerable for its intended use case: Non-sensitive communication about gaming. I think that as of March 2026, this will no longer be the case.
+In 2023, [I wrote a piece about Discord](https://utterlunacy.github.io/uselessauth/posts/discord-not-main-messenger/). I argued that Discord was not built to be a private messenger and not suitable for sharing private information. Back then, I still thought of Discord as tolerable for its intended use case: Non-sensitive communication about gaming. I think that as of March 2026, this will no longer be the case.
 
 ## Discord Is Changing
 
