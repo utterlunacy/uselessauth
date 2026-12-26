@@ -24,7 +24,7 @@ But how does Discord handle your
 
 ### Privacy
 
-I requested that Discord sends me my personal data. The package Discord sent me was 320MB in size and included info like my
+I requested that Discord send me my personal data. The package Discord sent me was 320MB in size and included info like my
 
 - IP address
 - E-mail address

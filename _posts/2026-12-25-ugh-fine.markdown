@@ -10,7 +10,7 @@ image:
   alt: Apple Logo
 ---
 
-I've disliked Apple for most of my life for numerous reasons including anti consumer actions, and bad product and software design. They're a company that loves making decisions for you, which annoys me. Despite that, I own a Mac, and I use it a lot.
+I've disliked Apple for most of my life for numerous reasons including anti-consumer actions, and bad product and software design. They're a company that loves making decisions for you, which annoys me. Despite that, I own a Mac, and I use it a lot.
 
 Recently, I found a very good deal online on a barely-used MacBook Pro. Given that I was looking for a new laptop anyway, I had a look. I tried finding something that met my needs similarly, and everything I found was either far more expensive, or made compromises in other areas. This thing became more and more appealing. Of course it would also come with major drawbacks. Most of all macOS and Apple's locked down ecosystem. This was also a feature in a way because some creative software simply doesn't work that well on Linux (yet), and having at least one device with a corpo OS on it can come in handy.
 

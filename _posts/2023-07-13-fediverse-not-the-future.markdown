@@ -42,7 +42,7 @@ However, more users is not always better. This is – as always – because of
 ## Money
 
 The main reason behind Reddit’s API changes and Twitter Blue is money. This is and always will be the driving force for companies.  
-It makes sense. The people need to be paid, the servers need to be run. This isn’t _entirely_ different for the Fediverse. Most instances are financed through donations. Donations are made by the vast minority of users. Mostly the ones who understand that financial support is needed.
+It makes sense. The people need to be paid, the servers need to be run. This isn’t _entirely_ different for the Fediverse. Most instances are financed through donations. Donations are made by the small minority of users. Mostly the ones who understand that financial support is needed.
 
 Now imagine we bring a huge amount of new users to the Fediverse who _don’t_ understand this. These users only want to have a place that they can doom scroll like Twitter, Reddit or TikTok. They are used to everything being paid for without them doing so. They’ll fill the site with content, just like they’re used to. This makes the site more appealing and is actually great! But if people don’t realize the importance of financing the platforms, it could end up hurting them.
 

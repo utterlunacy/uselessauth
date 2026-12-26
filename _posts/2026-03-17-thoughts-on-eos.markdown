@@ -44,7 +44,7 @@ During the early days of me using /e/OS, stability and performance were still qu
 
 The preinstalled maps app "Magic Earth" is proprietary, which I think is just stupid. It uses OSM data, and I've tried it for driving, which it handles quite well. In the end, I still wound up using Organic Maps, though, since I didn't see the point in using a proprietary maps app on an OS that is supposed to be open.
 
-Speaking of apps, "App Lounge" is great when it works, but it often has long loading times, or trouble installing apps. Often times when tapping "install" on an app, it won't work and shows a "retry" button that also doesn't work. I would guess that this is due to the way that App Lounge sources apps from Google Play. I have gotten around it by installing [F-Droid](https://f-droid.org/) and [Aurora Store](https://store.auroraoss.com/) as a backup.
+Speaking of apps, "App Lounge" is great when it works, but it often has long loading times, or trouble installing apps. Oftentimes, when tapping "install" on an app, it won't work and shows a "retry" button that also doesn't work. I would guess that this is due to the way that App Lounge sources apps from Google Play. I have gotten around it by installing [F-Droid](https://f-droid.org/) and [Aurora Store](https://store.auroraoss.com/) as a backup.
 
 Multitasking sometimes acts weird, with the task switching gestures occasionally not working properly and leaving me with a blank screen that says "no recent items". I haven't heard anyone else complain about this, though.
 
