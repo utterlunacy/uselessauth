@@ -29,7 +29,7 @@ The resulting API changes resulted in massive protests and thousands of users pu
 
 This is great! Corporate platforms are being driven off cliffs, making way for federated ones! Awesome!
 
-Well, yes and no. To be honest, most people couldn’t care less about all the aspects that make the Fediverse what it is. They want an app on their phone that let’s them scroll for an excessive amount of time. They don’t want to learn about Activity Pub, instances and all that.  
+Well, yes and no. To be honest, most people couldn’t care less about all the aspects that make the Fediverse what it is. They want an app on their phone that lets them scroll for an excessive amount of time. They don’t want to learn about Activity Pub, instances and all that.  
 Insert your email, put in a password and off you go. That’s what people want.
 
 The Fediverse is not that. It’s kind of… different. I mean, the very first thing you get asked when signing up for a Fediverse platform is “Which Instance?”. The signup process in the Fediverse is more complicated than people are used to.
@@ -42,7 +42,7 @@ However, more users is not always better. This is – as always – because of
 ## Money
 
 The main reason behind Reddit’s API changes and Twitter Blue is money. This is and always will be the driving force for companies.  
-It makes sense. The people need to be payed, the servers need to be run. This isn’t _entirely_ different for the Fediverse. Most instances are financed through donations. Donations are made by the vast minority of users. Mostly the ones who understand that financial support is needed.
+It makes sense. The people need to be paid, the servers need to be run. This isn’t _entirely_ different for the Fediverse. Most instances are financed through donations. Donations are made by the vast minority of users. Mostly the ones who understand that financial support is needed.
 
 Now imagine we bring a huge amount of new users to the Fediverse who _don’t_ understand this. These users only want to have a place that they can doom scroll like Twitter, Reddit or TikTok. They are used to everything being paid for without them doing so. They’ll fill the site with content, just like they’re used to. This makes the site more appealing and is actually great! But if people don’t realize the importance of financing the platforms, it could end up hurting them.
 
