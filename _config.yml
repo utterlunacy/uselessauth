@@ -16,10 +16,10 @@ timezone:
 
 title: UselessAuth # the main title
 
-tagline: 🎏 # it will display as the subtitle
+tagline: a blog 🎏 # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  UselessAuth: Home of luna 🎏.
+  UselessAuth: a blog 🎏.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
