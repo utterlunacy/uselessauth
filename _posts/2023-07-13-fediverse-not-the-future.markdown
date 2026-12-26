@@ -1,5 +1,6 @@
 ---
 layout: post
+hidden: true
 title:  "Why The Fediverse is Not The Future of The Internet."
 date:   2023-07-13 15:11:13 +0100
 categories: internet fediverse
